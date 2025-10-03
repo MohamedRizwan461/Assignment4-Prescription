@@ -1,0 +1,156 @@
+/* site.css - complete style for the app */
+
+/* Body background image */
+body {
+    /* primary local background (place your image at wwwroot/images/background.jpg). Falls back to medicine image, remote Unsplash, then gradient. */
+    background-image: url('/images/background.jpg'), url('/images/medicine-bg.jpg'), url('https://images.unsplash.com/photo-1580281657521-6da1181a6a60?auto=format&fit=crop&w=1600&q=60'), linear-gradient(180deg, #f5f7fa 0%, #e9eef6 100%);
+    background-repeat: no-repeat, no-repeat;
+    background-size: cover, cover, cover, auto;
+    background-position: center center, center center, center center, center;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 1rem;
+    color: #212529;
+}
+
+/* Table styling - for Home page prescription list */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+    background-color: white;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+table thead {
+    background-color: #007bff;
+    color: white;
+}
+
+table th, table td {
+    padding: 0.75rem 1rem;
+    border: 1px solid #dee2e6;
+    text-align: left;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+table a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+table a:hover {
+    text-decoration: underline;
+}
+
+/* Validation summary and message styles */
+.validation-summary {
+    color: #b00020;
+    margin-bottom: 1rem;
+    border: 1px solid #b00020;
+    padding: 0.5rem;
+    background-color: #f9d6d5;
+    border-radius: 4px;
+}
+
+.validation-message {
+    color: #b00020;
+    font-size: 0.9rem;
+    font-style: italic;
+    margin-top: 0.3rem;
+    display: block;
+}
+
+/* Forms styling - Add and Edit pages */
+form {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1rem 2rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: white;
+    box-shadow: 0 0 8px rgba(0,0,0,0.05);
+}
+
+form div {
+    margin-bottom: 1.2rem;
+}
+
+form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+form input[type="text"],
+form input[type="number"],
+form input[readonly],
+form select {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+form button, form a.btn {
+    padding: 0.5rem 1rem;
+    margin-right: 0.6rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    text-decoration: none;
+    display: inline-block;
+    line-height: 1.9rem;
+}
+
+form button {
+    background-color: #007bff;
+    color: white;
+    border: 1px solid #007bff;
+}
+
+form button:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+form a.btn {
+    background-color: #6c757d;
+    color: white;
+}
+
+form a.btn:hover {
+    background-color: #5a6268;
+}
+
+/* Add/Edit page specific background and card */
+.add-edit-background {
+    min-height: calc(100vh - 2rem);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1rem;
+    /* subtle overlay using linear-gradient over the existing body background */
+    background: linear-gradient(rgba(255,255,255,0.6), rgba(255,255,255,0.6));
+}
+
+.form-card {
+    width: 100%;
+    max-width: 720px;
+    padding: 1.25rem 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(0,0,0,0.06);
+}
+
+
+

@@ -1,0 +1,34 @@
+﻿@model List<Prescription>
+
+<h2>Wallgreens</h2>
+
+<p>
+    <a asp-controller="Prescription" asp-action="AddEdit">Add New Prescription</a>
+</p>
+
+<table>
+    <thead>
+        <tr>
+            <th>Medication Name</th>
+            <th>Fill Status</th>
+            <th>Cost</th>
+            <th>Request Date</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+    @foreach (Prescription item in Model)
+    {
+        <tr>
+            <td>@item.MedicationName</td>
+            <td>@item.FillStatus</td>
+            <td>@($"${item.Cost:0.00}")</td>
+            <td>@item.RequestTime.ToString("MM/dd/yyyy HH:mm")</td>
+            <td>
+                <a asp-controller="Prescription" asp-action="AddEdit" asp-route-id="@item.PrescriptionId">Edit</a> |
+                <a asp-controller="Prescription" asp-action="Delete" asp-route-id="@item.PrescriptionId">Delete</a>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>
